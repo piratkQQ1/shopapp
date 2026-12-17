@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apple Store — Магазин техники</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">Apple<span>Store.</span></div>
+
+    <nav>
+        <a href="#home">Главная</a>
+        <a href="#products">Каталог</a>
+        <a href="#about">О магазине</a>
+    </nav>
+
+    <button class="cart-button" onclick="toggleCart()">
+        🛒 Корзина <span id="cart-count">0</span>
+    </button>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="subtitle">НОВОЕ ПОКОЛЕНИЕ ТЕХНОЛОГИЙ</p>
+        <h1>Технологии,<br>которые вдохновляют.</h1>
+        <p>Оригинальная техника Apple в одном месте.</p>
+        <a href="#products" class="hero-button">Смотреть каталог</a>
+    </div>
+    <div class="hero-image">
+        <img src="https://ok-mobile.ru/wp-content/uploads/sites/30/2023/03/apple-2023.jpg" alt="iPhone">
+    </div>
+</section>
+
+<section class="products-section" id="products">
+    <div class="section-title">
+        <p>НАШ АССОРТИМЕНТ</p>
+        <h2>Популярные товары</h2>
+    </div>
+
+    <div class="products" id="products-list"></div>
+</section>
+
+<section class="about" id="about">
+    <h2>Почему AppleStore?</h2>
+    <p>Современная техника, удобный заказ и качественный сервис.</p>
+
+    <div class="advantages">
+        <div> <h3>Доставка</h3><p>Быстрая доставка</p></div>
+        <div> <h3>Гарантия</h3><p>Гарантия на товары</p></div>
+        <div> <h3>Оплата</h3><p>Удобная оплата</p></div>
+    </div>
+</section>
+
+<footer>
+    <h2>AppleStore.</h2>
+    <p>© 2026 AppleStore. Учебный проект.</p>
+</footer>
+
+<!-- Корзина -->
+<div class="cart-overlay" id="cart-overlay" onclick="closeCart()"></div>
+
+<div class="cart" id="cart">
+    <div class="cart-header">
+        <h2>Моя корзина</h2>
+        <button onclick="closeCart()">✕</button>
+    </div>
+
+    <div id="cart-items"></div>
+
+    <div class="cart-footer">
+        <h3>Итого: <span id="total-price">0 ₽</span></h3>
+        <button class="checkout" onclick="checkout()">Оформить заказ</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
